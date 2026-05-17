@@ -1,0 +1,1 @@
+I want to post about the QA Code Review SKILL created that uses JIRA MCP integration and reads story details directly from there, uses reference coding standard guidelines docs + company internal business validation + project framework understanding and structure guidelines and the diff in code from target branch and reviews it. 

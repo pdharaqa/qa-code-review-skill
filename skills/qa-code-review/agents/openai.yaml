@@ -1,0 +1,4 @@
+interface:
+  display_name: "QA Code Review"
+  short_description: "Review diffs with story and QA context"
+  default_prompt: "Use $qa-code-review to review my current branch against main using the JIRA story key I provide."
